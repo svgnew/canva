@@ -1,0 +1,61 @@
+.app-container {
+  padding: 16px;
+}
+
+.svg-preview {
+  width: 100%;
+  max-height: 300px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fafafa;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+.svg-preview svg {
+  max-width: 100%;
+  max-height: 276px;
+  height: auto;
+}
+
+.error-message {
+  color: #e03131;
+  font-size: 13px;
+  padding: 8px 12px;
+  background-color: #fff0f0;
+  border-radius: 6px;
+  margin: 4px 0;
+}
+
+.status-text {
+  font-size: 13px;
+  color: #666;
+  text-align: center;
+  padding: 8px 0;
+}
+
+.simplify-controls {
+  padding: 8px 0;
+}
+
+.slider-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.color-count {
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  color: #333;
+  font-weight: 600;
+}
+
+.hidden-input {
+  display: none;
+}

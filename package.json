@@ -1,0 +1,25 @@
+{
+  "name": "svgnew-canva-app",
+  "version": "1.0.0",
+  "description": "SVG.new vectorization app for Canva",
+  "author": "SVG.new <contact@svg.new>",
+  "homepage": "https://svg.new/canva",
+  "private": true,
+  "scripts": {
+    "start": "canva-apps start",
+    "build": "canva-apps build"
+  },
+  "dependencies": {
+    "@canva/app-ui-kit": "^4.0.0",
+    "@canva/design": "^2.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@canva/app-components": "^1.0.0",
+    "@canva/cli": "^1.0.0",
+    "typescript": "^5.3.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0"
+  }
+}
